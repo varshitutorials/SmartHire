@@ -139,6 +139,7 @@ export default function DashboardPage() {
 
   return (
     <div className="min-h-screen bg-hero-mesh" style={{ background: 'var(--bg-page)' }}>
+
       <NavHeader onLogout={handleLogout} userName={user?.name} />
 
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
@@ -148,9 +149,12 @@ export default function DashboardPage() {
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
             <div>
               <p className="section-label mb-2">Dashboard</p>
-              <h2 className="text-3xl sm:text-4xl font-bold tracking-tight" style={{ color: 'var(--text-primary)' }}>
-                Welcome back,{' '}
-                <span className="text-gradient">{user?.name?.split(' ')[0] ?? 'there'}</span> 👋
+              <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-gradient" >
+                 <span className="text-gradient inline-block">
+    
+                     Welcome back, {user?.name?.split(' ')[0] ?? 'there'} 👋
+                  </span>
+                
               </h2>
               <p className="mt-2 text-base" style={{ color: 'var(--text-secondary)' }}>
                 Ready to sharpen your interview skills? Pick an activity below.
